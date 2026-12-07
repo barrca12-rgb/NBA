@@ -1,10 +1,10 @@
 {
- "pulled_at": "2026-12-06T07:23:24+00:00",
- "calls": 3,
+ "pulled_at": "2026-12-07T07:58:38+00:00",
+ "calls": 9,
  "source": "LUMA Basketball Research (lumahoops.org), CC BY 4.0",
  "rows": {
-  "arc_live_2027.csv": 1540,
-  "loki_2027.csv": 4448,
+  "arc_live_2027.csv": 1900,
+  "loki_2027.csv": 5199,
   "loki_pre_2014.csv": 566,
   "loki_pre_2015.csv": 579,
   "loki_pre_2016.csv": 572,
